@@ -1,0 +1,760 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Teko:wght@300..700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #d94c2f;
+}
+html {
+  scroll-behavior: smooth;
+}
+section h2 {
+  font-family: Teko, sans-serif;
+  font-size: 44px;
+  color: rgb(44, 35, 77);
+  padding: 25px 0;
+}
+section .lined-text {
+  color: #d94c2f; /* the orange text color */
+  font-size: 18px;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  gap: 20px; /* space between line and text */
+  font-family: Teko, sans-serif;
+  font-weight: 500;
+}
+section button {
+  background-color: red;
+  color: white;
+  font-family: Teko, sans-serif;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: 400;
+  border: none;
+  cursor: pointer;
+}
+section button:hover {
+  background-color: rgb(129, 34, 34);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* --HEADER-- */
+header {
+  background-image: url(images/fight1.jpg);
+  min-height: 100vh;
+  background-size: contain;
+  background-blend-mode: darken;
+  /* position: relative; */
+}
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  color: white;
+  font-family: Teko, sans-serif;
+  background-color: black;
+  position: fixed;
+  width: 100%;
+  top: 0;
+}
+.logo {
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  gap: 10px;
+}
+.logo h1 {
+  font-size: 45px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.logo img {
+  height: 45px;
+  width: 45px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-size: 20px;
+}
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+}
+.nav-links li a:hover {
+  color: rgb(163, 37, 37);
+}
+
+.nav-links button {
+  background-color: red;
+  color: white;
+  font-family: Teko, sans-serif;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: 400;
+  border: none;
+  cursor: pointer;
+}
+.nav-links button:hover {
+  background-color: rgb(129, 34, 34);
+}
+/* NAV-SECTION */
+
+.nav-sec {
+  margin: 15rem 7rem;
+}
+.nav-sec h1 {
+  color: white;
+  padding: 2rem 0;
+  font-family: Teko, sans-serif;
+  font-size: 70px;
+}
+.lined-text {
+  color: #d94c2f; /* the orange text color */
+  font-size: 18px;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  gap: 20px; /* space between line and text */
+  font-family: Teko, sans-serif;
+  font-weight: 500;
+}
+
+.lined-text::before {
+  content: "";
+  width: 70px; /* length of the line */
+  height: 2px; /* thickness of the line */
+  background-color: #d94c2f; /* same color as text */
+  display: inline-block;
+}
+
+.nav-sec button {
+  background-color: red;
+  color: white;
+  font-family: Teko, sans-serif;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: 400;
+  border: none;
+  cursor: pointer;
+}
+.nav-sec button:hover {
+  background-color: rgb(129, 34, 34);
+}
+/* HEADER-END */
+
+/* -----MAIN----- */
+/* ABOUT-SECTION */
+.about-section {
+  margin: 5rem 7rem;
+  display: flex;
+  gap: 120px;
+  align-items: center;
+}
+.about-section img {
+  width: 100%;
+  height: 700px;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.about-section h2 {
+  font-family: Teko, sans-serif;
+  font-size: 44px;
+  color: rgb(44, 35, 77);
+  padding: 20px 0;
+}
+.about-section p {
+  padding: 15px 0;
+  word-wrap: break-word;
+  font-family: Barlow, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 30px;
+}
+.about-section p:nth-of-type(2) {
+  font-weight: 300;
+  color: rgb(33, 32, 37);
+  padding-bottom: 50px;
+}
+.about-section button {
+  background-color: red;
+  color: white;
+  font-family: Teko, sans-serif;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: 400;
+  border: none;
+  cursor: pointer;
+}
+.about-section button:hover {
+  background-color: rgb(143, 63, 63);
+}
+/* SERVICES-SECTION */
+.services-section {
+  background-image: url(images/benddumb.jpg);
+  min-height: 100vh;
+  background-size: cover;
+  background-blend-mode: darken;
+}
+.services-div {
+  margin: 15rem 7rem;
+  margin-bottom: 0;
+}
+.services-div h2 {
+  font-family: Teko, sans-serif;
+  font-size: 44px;
+  color: white;
+  padding: 20px 0;
+}
+.services-div button {
+  background-color: red;
+  color: white;
+  font-family: Teko, sans-serif;
+  padding: 15px 40px;
+  font-size: 18px;
+  font-weight: 400;
+  border: none;
+  cursor: pointer;
+  margin-left: 60rem;
+}
+.services-div button:hover {
+  background-color: rgb(129, 34, 34);
+}
+
+.services-box {
+  margin: 4rem 6rem;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+#services-line {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  padding: 61px 60px;
+  width: fit-content;
+  border-radius: 2px;
+}
+#services-line i {
+  font-size: 50px;
+  padding-bottom: 20px;
+}
+#services-line i:hover {
+  color: rgb(212, 100, 100);
+  cursor: pointer;
+}
+#services-line h4 {
+  font-family: Barlow, sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 30px;
+  padding: 10px 0;
+}
+#services-line h4:hover {
+  color: rgb(212, 100, 100);
+  cursor: pointer;
+}
+#services-line p {
+  font-family: Barlow, sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 30px;
+  text-align: center;
+  padding: 10px 0;
+}
+/* MODEL-SECTION */
+.model-section {
+  margin: 5rem 7rem;
+  display: flex;
+  gap: 120px;
+  align-items: center;
+}
+.model-section img {
+  width: 100%;
+  height: 700px;
+  object-fit: cover;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.model-section h2 {
+  font-family: Teko, sans-serif;
+  font-size: 44px;
+  color: rgb(44, 35, 77);
+  padding: 25px 0;
+}
+.model-section p {
+  padding: 20px 0;
+  word-wrap: break-word;
+  font-family: Barlow, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 30px;
+}
+.model-section h5 {
+  padding: 20px 0;
+  font-size: 24px;
+  font-weight: 500;
+  font-family: Teko, sans-serif;
+}
+.model-section h5 span {
+  color: #767676;
+  font-size: 16px;
+  font-family: Teko, sans-serif;
+  font-weight: 500;
+  padding-left: 10px;
+}
+
+/* =====SQUATT-SECTION===== */
+.squatt-section {
+  margin: 11rem 0;
+  display: flex;
+}
+.squatt-section > img {
+  width: 658px;
+  height: 900px;
+  object-fit: cover;
+}
+.squatt-div {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px 30px;
+  margin-left: 35px;
+}
+.squatt-div img {
+  width: 314px;
+  height: 435px;
+  object-fit: cover;
+}
+
+/* MEMBERS-SECTION */
+.members-section {
+  margin: 0 7rem;
+}
+.members-section button {
+  margin-left: 60rem;
+  padding: 15px 40px;
+}
+
+.big-daddy {
+  position: relative;
+  margin: 3rem 0;
+  display: flex;
+  /* justify-content: space-between; */
+  gap: 30px;
+}
+
+.biggie {
+  position: relative;
+}
+
+.bpt {
+  position: absolute;
+  top: 80%;
+  left: 8%;
+}
+
+.biggie h5 {
+  font-size: 20px;
+  font-weight: 700;
+  font-family: Barlow, sans-serif;
+  padding-top: 10px;
+  color: white;
+}
+.lined-text {
+  color: rgb(240, 78, 60); /* the orange text color */
+  font-size: 18px;
+  /* letter-spacing: 2px; */
+  display: flex;
+  align-items: center;
+  gap: 20px; /* space between line and text */
+  font-family: Teko, sans-serif;
+  font-weight: 400;
+}
+
+.lined-text::before {
+  content: "";
+  width: 50px; /* length of the line */
+  height: 2px; /* thickness of the line */
+  background-color: #d94c2f; /* same color as text */
+  display: inline-block;
+}
+.biggie:nth-of-type(1) {
+  background-image: url(images/shirts1.webp);
+  background-size: cover;
+  height: 536.031px;
+  width: 370px;
+}
+.biggie:nth-of-type(2) {
+  background-image: url(images/shirts2.webp);
+  background-size: cover;
+  height: 536.031px;
+  width: 370px;
+}
+.biggie:nth-of-type(3) {
+  background-image: url(images/shirts3.webp);
+  background-size: cover;
+  height: 536.031px;
+  width: 370px;
+}
+.biggie p h5 {
+  padding-top: 500px;
+}
+
+/* APRIL-SECTION */
+.april-section {
+  margin: 7rem 0;
+  background-image: url(images/april.avif);
+  background-size: cover;
+  width: 1346px;
+  height: 351px;
+}
+.april-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4rem 5rem;
+}
+.april-div h2 {
+  color: white;
+  font-size: 60px;
+}
+.april-div button {
+  padding: 15px 40px;
+}
+
+/* SCHEDULE-SECTION */
+.schedule-section {
+  margin: 11rem 7rem;
+  text-align: center;
+}
+.schedule-section h4 {
+  color: #d94c2f;
+  font-family: Teko, sans-serif;
+  font-size: 24px;
+  font-weight: 300;
+  padding: 0 27rem;
+}
+.schedule-section h2 {
+  font-size: 50px;
+  font-weight: 700;
+}
+.schedule-days {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5rem;
+  align-items: center;
+}
+.schedule-days h5 {
+  color: rgb(44, 35, 77);
+  font-family: Teko, sans-serif;
+  font-size: 25px;
+  cursor: pointer;
+  font-weight: 500;
+}
+.schedule-days h5:nth-of-type(3) {
+  background-color: rgb(255, 19, 19);
+  color: white;
+  padding: 15px 30px;
+}
+.schedule-hours {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 7rem;
+}
+.schedule-box {
+  font-family: Teko, sans-serif;
+}
+
+.schedule-box h6 {
+  background-color: black;
+  color: white;
+  padding: 7px 20px;
+  font-size: 16px;
+  font-weight: 400;
+}
+.schedule-box h5 {
+  color: rgb(44, 35, 77);
+  font-size: 30px;
+  font-weight: 500;
+  padding-top: 10px;
+}
+.schedule-box p {
+  color: rgb(44, 35, 77);
+  font-size: 14px;
+  font-family: Barlow, sans-serif;
+  padding-top: 10px;
+}
+.schedule-box p span {
+  color: gray;
+}
+.schedule-box:hover {
+  background-color: rgb(255, 19, 19);
+  padding: 40px 35px;
+  color: white;
+}
+.schedule-box:hover.schedule-box h6 {
+  background-color: white;
+  color: black;
+}
+.schedule-box:hover.schedule-box h5 {
+  color: white;
+}
+.schedule-box:hover.schedule-box p {
+  color: white;
+}
+.schedule-box:hover.schedule-box p span {
+  color: white;
+}
+
+#dude {
+  background-color: rgb(255, 19, 19);
+  padding: 40px 35px;
+}
+#dude h6 {
+  background-color: white;
+  color: black;
+}
+#dude h5 {
+  color: white;
+}
+#dude p {
+  color: white;
+}
+#dude p span {
+  color: white;
+}
+/* CONTACT-SECTION */
+.contact-section {
+  margin: 5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  background-color: whitesmoke;
+}
+.contact-section img {
+  width: 619.156px;
+  height: 837px;
+}
+
+#name {
+  padding: 15px 80px;
+  padding-left: 20px;
+  text-align: start;
+  color: black;
+  font-size: 16px;
+  font-family: Barlow, sans-serif;
+  border: none;
+  box-shadow: 0 0 3px rgba(150, 150, 150, 0.3);
+  margin: 10px 0;
+}
+#phone {
+  padding: 15px 80px;
+  padding-left: 20px;
+  text-align: start;
+  color: gray;
+  font-size: 16px;
+  font-family: Barlow, sans-serif;
+  border: none;
+  box-shadow: 0 0 3px rgba(150, 150, 150, 0.3);
+  margin: 10px 0;
+}
+#bust {
+  padding: 15px 160px;
+  padding-left: 20px;
+  text-align: start;
+  color: gray;
+  font-size: 16px;
+  font-family: Barlow, sans-serif;
+  border: none;
+  box-shadow: 0 0 3px rgba(150, 150, 150, 0.3);
+  margin: 10px 0;
+}
+#email {
+  padding: 15px 80px;
+  padding-left: 20px;
+  text-align: start;
+  color: gray;
+  font-size: 16px;
+  font-family: Barlow, sans-serif;
+  border: none;
+  box-shadow: 0 0 3px rgba(150, 150, 150, 0.3);
+  margin: 10px 0;
+}
+#message {
+  padding-bottom: 90px;
+  padding-right: 24rem;
+  padding-left: 20px;
+  padding-top: 15px;
+  font-size: 16px;
+  font-family: Barlow, sans-serif;
+  border: none;
+  box-shadow: 0 0 3px rgba(150, 150, 150, 0.3);
+  margin: 10px 0;
+}
+.contact-div button {
+  padding: 15px 40px;
+  margin: 40px 0;
+}
+
+/* BLOG-SECTION */
+.blog-section {
+  margin: 12rem 7rem;
+  text-align: center;
+}
+#lal {
+  margin: 0 25rem;
+}
+#lol {
+  color: rgb(25, 29, 52);
+  font-family: Barlow, sans-serif;
+  font-size: 16px;
+}
+
+.blog {
+  display: flex;
+  gap: 30px;
+  position: relative;
+}
+.school {
+  position: relative;
+}
+.learn {
+  position: absolute;
+  bottom: 0;
+}
+.school h6 {
+  background-color: rgb(255, 19, 19);
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  font-family: Barlow, sans-serif;
+  padding: 10px;
+  line-height: 30px;
+}
+.school:nth-of-type(1) {
+  background-image: url(images/blog1.webp);
+  background-size: cover;
+  height: 375.891px;
+  width: 570px;
+}
+.school:nth-of-type(2) {
+  background-image: url(images/blog2.webp);
+  background-size: cover;
+  height: 375.891px;
+  width: 570px;
+}
+
+.ear {
+  display: flex;
+  justify-content: space-around;
+}
+.pears {
+  flex-direction: column;
+  text-align: left;
+  padding: 2rem 0;
+}
+.pears h5 {
+  font-family: Barlow, sans-serif;
+  font-size: 24px;
+  color: rgb(25, 29, 52);
+  font-weight: 700;
+  line-height: 33.6px;
+  padding: 15px 0;
+}
+
+/* =======FOOTER======== */
+footer {
+  background-image: url(images/blog1.webp);
+  background-color: rgba(0, 0, 0, 0.753);
+  background-blend-mode: darken;
+  background-size: cover;
+  color: white;
+  width: 100%;
+  min-height: 100vh;
+  font-family: Barlow, sans-serif;
+  overflow: hidden;
+}
+.fish {
+  display: flex;
+  justify-content: space-around;
+  margin: 10rem 0;
+}
+#food h5 {
+  font-size: 18px;
+  font-weight: 700;
+  padding: 20px 0;
+}
+#food p {
+  font-size: 16px;
+  font-family: Barlow, sans-serif;
+  color: rgb(196, 196, 196);
+  font-weight: 300;
+  padding: 10px 0;
+  cursor: pointer;
+}
+#charlie img {
+  height: 40px;
+  width: 40px;
+  object-fit: cover;
+}
+#charlie h3 {
+  font-size: 45px;
+  font-weight: 500;
+  font-family: Teko, sans-serif;
+  cursor: pointer;
+  padding-top: 5px;
+}
+#charlie {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 5px;
+}
+
+#manner p {
+  font-size: 14px;
+  font-family: Barlow, sans-serif;
+  color: rgb(196, 196, 196);
+  font-weight: 400;
+  padding: 10px 0;
+  cursor: pointer;
+  line-height: 25.2px;
+}
+#manner ul {
+  display: flex;
+  padding-top: 20px;
+  align-items: center;
+  gap: 6px;
+}
+#manner i {
+  font-size: 20px;
+  margin-left: 10px;
+  color: rgb(196, 196, 196);
+}
+#pepper {
+  margin: 0 5rem;
+  border-top: 0.5px solid rgb(196, 196, 196);
+}
+#pepper p {
+  font-size: 16px;
+  font-family: Barlow, sans-serif;
+  font-weight: 300;
+  color: rgb(196, 196, 196);
+  text-align: center;
+  padding: 5rem 0;
+}
+/* ======FOOTER-END====== */
